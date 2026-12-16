@@ -164,25 +164,25 @@ Otherwise jump to step 5.
     ```
 You should see that a new conda environment has been created: RBRproc
 
-4. Activate the RBRproc conda environement
+6. Activate the RBRproc conda environement
     ```bash
     conda activate RBRproc
     ```
 Your command line is now starting with (RBRproc) instead of (base).
 
-5. Make sure your `.rsk` file(s) to process are in the `raw_data` folder (any file name works, you can drop several files in there at once)
+7. Make sure your `.rsk` file(s) to process are in the `raw_data` folder (any file name works, you can drop several files in there at once)
 
-6. Run the program main_process.py
+8. Run the program main_process.py
     ```bash
     python main_process.py
     ```
     It will list the `.rsk` files found, then ask you to enter the SOMLIT site ID for this run (the list of valid IDs is printed first) before starting the processing.
 
-7. A folder is created under your_path/Somlit_rbr_toolbox/proc_data
+9. A folder is created under your_path/Somlit_rbr_toolbox/proc_data
 it contains the outputs for all the .rsk files processed. They are stored in one
 folder for each daily file.
 
-8. To compare against SBE reference profiles, deposit the SBE Somlit-format CSVs in a `SBE_completed` folder next to `main_process.py`, then run:
+10. To compare against SBE reference profiles, deposit the SBE Somlit-format CSVs in a `SBE_completed` folder next to `main_process.py`, then run:
     ```bash
     python main_SBE_rbr_compar.py
     ```

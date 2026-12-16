@@ -152,13 +152,13 @@ Otherwise jump to step 5.
 
 4. Now if you type `conda` command in the terminal it will offer you several options meaning conda is installed.
 
-5. Create the RBRproc conda environment from the provided environment_linux.yml file provided. This file contains all packages and dependencies you need to run the code.
+5. Create the RBRproc conda environment from the environment_linux.yml file provided. This file contains all packages and dependencies you need to run the code.
 
-Type:
+    Type:
     ```bash
     conda env create -f environment_linux.yml
     ```
-Then type 
+    Then type:
     ```bash
     conda env list
     ```

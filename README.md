@@ -134,28 +134,43 @@ The following changes were made to generalize the toolbox beyond the RBR Maestro
 
 ### Installation steps
 
-1. Load the conda environement : [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [Anaconda](https://www.anaconda.com/)
+Please have in mind that installation steps differ depending of your OS: Linux, Windows, MacOS
 
-2. Clone the Repository on your machine:
+### For Linux users
+
+1. Clone the Repository in the folder of your choice on your machine. Open a terminal in the folder of your choice and type the following command.
    ```bash
    git clone https://github.com/epoirierIRD/Somlit_rbr_toolbox.git
    ```
-3. Create the conda environment from the provided environment.yml file provided. This file contains all packages and dependencies you need to run the code.
-**Be aware the pyrsktools pacakge is not in the .yml and must be installed via pip install, and must be version 1.3.0 or later (see note above).**
-For Linux geeks:
-    ```bash
-    conda env create -f environment.yml
-    ```
-For Windows users:
-use this environment file (Thanks A. Domeau): environment_win.yml
+   This will create a Somlit_rbr_toolbox folder that is an exact copy of the web repository.
 
-4. Activate the conda environement
-    ```bash
-    conda activate myenv
-    ```
-You can rename the environement at this setp.
+2. Make sure you have conda installed. Type conda command in your terminal. If an error message 'unknown command' apperas, you must install conda. 
+Otherwise jump to step 5.
 
-5. Make sure your `.rsk` file(s) are in the `raw_data` folder (any file name works, you can drop several files in there at once)
+3. To install the conda environment, follow the 
+[procedure to install Miniconda][https://www.anaconda.com/docs/getting-started/miniconda/install/linux-install]. Miniconda is sufficient.
+
+4. Now if you type 'conda' command in the terminal it will offer you several options meaning conda is installed.
+
+5. Create the RBRproc conda environment from the provided environment_linux.yml file provided. This file contains all packages and dependencies you need to run the code.
+
+Type:
+    ```bash
+    conda env create -f environment_linux.yml
+    ```
+Then type 
+    ```bash
+    conda env list
+    ```
+You should see that a new conda environment has been created: RBRproc
+
+4. Activate the RBRproc conda environement
+    ```bash
+    conda activate RBRproc
+    ```
+Your command line is now starting with (RBRproc) instead of (base).
+
+5. Make sure your `.rsk` file(s) to process are in the `raw_data` folder (any file name works, you can drop several files in there at once)
 
 6. Run the program main_process.py
     ```bash
@@ -164,7 +179,7 @@ You can rename the environement at this setp.
     It will list the `.rsk` files found, then ask you to enter the SOMLIT site ID for this run (the list of valid IDs is printed first) before starting the processing.
 
 7. A folder is created under your_path/Somlit_rbr_toolbox/proc_data
-contaiins the outputs for all the .rsk files processed. They are stored in one
+it contains the outputs for all the .rsk files processed. They are stored in one
 folder for each daily file.
 
 8. To compare against SBE reference profiles, deposit the SBE Somlit-format CSVs in a `SBE_completed` folder next to `main_process.py`, then run:

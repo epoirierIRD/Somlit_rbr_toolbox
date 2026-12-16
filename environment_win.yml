@@ -141,4 +141,3 @@ dependencies:
       - python-dateutil==2.9.0.post0
       - scipy==1.16.3
       - six==1.17.0
-prefix: C:\Users\Domeau\miniconda3

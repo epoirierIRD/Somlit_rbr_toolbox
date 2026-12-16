@@ -138,19 +138,19 @@ Please have in mind that installation steps differ depending of your OS: Linux, 
 
 ### For Linux users
 
-1. Clone the Repository in the folder of your choice on your machine. Open a terminal in the folder of your choice and type the following command.
+1. Clone the repository in the folder of your choice on your machine. Open a terminal in the folder of your choice and type the following command.
    ```bash
    git clone https://github.com/epoirierIRD/Somlit_rbr_toolbox.git
    ```
    This will create a Somlit_rbr_toolbox folder that is an exact copy of the web repository.
 
-2. Make sure you have conda installed. Type conda command in your terminal. If an error message 'unknown command' apperas, you must install conda. 
+2. To make sure that you have conda installed: type `conda` command in your terminal. If an error message `unknown command` appears, you must install conda. 
 Otherwise jump to step 5.
 
 3. To install the conda environment, follow the 
 [procedure to install Miniconda][https://www.anaconda.com/docs/getting-started/miniconda/install/linux-install]. Miniconda is sufficient.
 
-4. Now if you type 'conda' command in the terminal it will offer you several options meaning conda is installed.
+4. Now if you type `conda command in the terminal it will offer you several options meaning conda is installed.
 
 5. Create the RBRproc conda environment from the provided environment_linux.yml file provided. This file contains all packages and dependencies you need to run the code.
 

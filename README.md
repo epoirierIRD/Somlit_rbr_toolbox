@@ -148,9 +148,9 @@ Please have in mind that installation steps differ depending of your OS: Linux, 
 Otherwise jump to step 5.
 
 3. To install the conda environment, follow the 
-[procedure to install Miniconda][https://www.anaconda.com/docs/getting-started/miniconda/install/linux-install]. Miniconda is sufficient.
+[procedure to install Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/install/linux-install). Miniconda is sufficient.
 
-4. Now if you type `conda command in the terminal it will offer you several options meaning conda is installed.
+4. Now if you type `conda` command in the terminal it will offer you several options meaning conda is installed.
 
 5. Create the RBRproc conda environment from the provided environment_linux.yml file provided. This file contains all packages and dependencies you need to run the code.
 
